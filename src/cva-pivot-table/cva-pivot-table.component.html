@@ -1,0 +1,13 @@
+<h2 class="widgetHeader">--Pivot Table--</h2>
+<h3>Select 1st column:</h3>
+<cva-ddl [cvaDDLOptions]="categories" (cvaDDLOptionChange)="updateFirstColumn($event)"></cva-ddl>
+<h3>Select 2nd column:</h3>
+<cva-ddl [cvaDDLOptions]="categories" (cvaDDLOptionChange)="updateSecondColumn($event)"></cva-ddl>
+<h3>Select 3rd column:</h3>
+<cva-ddl [cvaDDLOptions]="categories" (cvaDDLOptionChange)="updateThirdColumn($event)"></cva-ddl>
+@if (columnMatchWarning){
+  <div class="warning">Please select different columns for the pivot table.</div>
+}
+@else {
+  <div #pivotContainer></div>
+}

@@ -1,0 +1,8 @@
+<cc-multi-select #ccMultiSelect [data]="dataFromWidget" search="true" (input)="multiSelectCaptured($event)">
+  <label for="input-text1" id="input-text1descr">{{labelFromParent}}</label>
+  <input
+    formControlName="formControl"
+    id="input-text1"
+    aria-describedby="input-text1descr"
+    type="text" />
+</cc-multi-select>

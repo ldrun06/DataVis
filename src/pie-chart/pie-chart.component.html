@@ -1,0 +1,13 @@
+<h2 class="widgetHeader">--Pie Chart--</h2>
+<h3>Select a pie chart category:</h3>
+<cva-ddl [cvaDDLOptions]="categories" (cvaDDLOptionChange)="updateCategory($event)"></cva-ddl>
+<h3>Select a pie chart value:</h3>
+<cva-ddl [cvaDDLOptions]="values" (cvaDDLOptionChange)="updateValue($event)"></cva-ddl>
+<p>
+  <div #pieChartValueDisplay></div>
+@if (columnMatchWarning){
+  <p class="warning">The category and the value must not be the same.</p>
+}
+@else {
+  <div><figure id="pie"></figure></div>
+}

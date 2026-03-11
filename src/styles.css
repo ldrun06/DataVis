@@ -1,1 +1,8 @@
-/* You can add global styles to this file, and also import other style files */
+.widgetHeader {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+.warning {
+  color: #aa0000;
+}

@@ -1,0 +1,9 @@
+<p><cva-ddl [labelFromParent]="'Source table'" [cvaDDLOptions]="'Unselected,SmallTable,RMSIncident,RMSIncident Big,CADIncident,RMSOfficer,Crime,Vehicle,Person'" (cvaDDLOptionChange)="updateSourceTable($event)"></cva-ddl></p>
+<p><cva-barChart [sourceTable]="selectedSourceTable"></cva-barChart></p>
+<p><cva-horizBarChart [sourceTable]="selectedSourceTable"></cva-horizBarChart></p>
+<p><cva-pivotTable [sourceTable]="selectedSourceTable"></cva-pivotTable></p>
+<p><cva-lineChart [sourceTable]="selectedSourceTable"></cva-lineChart></p>
+<p><cva-pieChart [sourceTable]="selectedSourceTable"></cva-pieChart></p>
+<p><cva-indicator [sourceTable]="selectedSourceTable"></cva-indicator></p>
+<p><cva-table [sourceTable]="selectedSourceTable"></cva-table></p>
+<p><cva-table-agg [sourceTable]="selectedSourceTable"></cva-table-agg></p>

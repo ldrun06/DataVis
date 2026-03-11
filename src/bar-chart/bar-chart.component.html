@@ -1,0 +1,16 @@
+<h2 class="widgetHeader">--Vertical Bar Chart--</h2>
+<h3>Select a bar chart category:</h3>
+<cva-ddl [cvaDDLOptions]="categories" (cvaDDLOptionChange)="updateCategory($event)"></cva-ddl>
+<h3>Select a bar chart value:</h3>
+<cva-ddl [cvaDDLOptions]="values" (cvaDDLOptionChange)="updateValue($event)"></cva-ddl>
+@if (numericValueColumnSelected){
+  <cva-ddl cvaDDLOptions="Count Unique,Sum,Count All,Min,Max,Avg,Median" (cvaDDLOptionChange)="updateFunction($event)"></cva-ddl>
+}
+<p>
+  <div #barChartValueDisplay></div>
+@if (columnMatchWarning){
+  <p class="warning">The category and the value must not be the same.</p>
+}
+@else{
+  <div><figure id="bars"></figure></div>
+}

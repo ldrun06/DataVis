@@ -1,0 +1,7 @@
+﻿CADDispositionKey,CustomerKey,ContributingSourceId,CADIncidentkey,CADIncidentContributingSourceId,CADDispositionSequence,DispositionCode,DispositionDesc,DispositionCodeKey,CreatedUTC,ModifiedUTC,MarkDeleted
+1,1,"CADDisposition-202072701            ",3,"CADIncident-202012307               ",1,"RE                                                ",Reassigned,1035,2025-09-02 11:31:53.4800000,2025-09-02 11:31:53.4800000,0
+2,1,"CADDisposition-20208916             ",3,"CADIncident-202012307               ",2,"PR                                                ",Patient Refused Care,1034,2025-09-02 11:31:53.4833333,2025-09-02 11:31:53.4833333,0
+3,1,"CADDisposition-202229336            ",4,"CADIncident-20219545                ",1,"XC                                                ",Cancelled by Complainant,1020,2025-09-02 11:31:53.5100000,2025-09-02 11:31:53.5100000,0
+4,1,"CADDisposition-202168387            ",4,"CADIncident-20219545                ",2,"DR                                                ",Disturbance Verbal Resolve,1026,2025-09-02 11:31:53.5133333,2025-09-02 11:31:53.5133333,0
+5,1,"CADDisposition-202227768            ",5,"CADIncident-202261302               ",1,"DR                                                ",Disturbance Verbal Resolve,1026,2025-09-02 11:31:53.5200000,2025-09-02 11:31:53.5200000,0
+6,1,"CADDisposition-202284884            ",5,"CADIncident-202261302               ",2,"REF                                               ",Referred,1036,2025-09-02 11:31:53.5233333,2025-09-02 11:31:53.5233333,0

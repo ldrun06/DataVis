@@ -1,0 +1,11 @@
+<h2 class="widgetHeader">--Line Chart--</h2>
+<h3>Select a line chart category:</h3>
+<cva-ddl [cvaDDLOptions]="categories" (cvaDDLOptionChange)="updateCategory($event)"></cva-ddl>
+<h3>Select a line chart value:</h3>
+<cva-ddl [cvaDDLOptions]="values" (cvaDDLOptionChange)="updateValue($event)"></cva-ddl>
+@if (columnMatchWarning){
+  <p class="warning">The category and the value must not be the same.</p>
+}
+<p>
+  <div id="valueDisplay"></div>
+  <div><figure id="line"></figure></div>

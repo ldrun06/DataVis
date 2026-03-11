@@ -1,0 +1,10 @@
+<h2 class="widgetHeader">--Indicator--</h2>
+<h3>Select which mathematical indicator that you need:</h3>
+<cva-ddl [cvaDDLOptions]="mathOperators" (cvaDDLOptionChange)="updateMathFunction($event)"></cva-ddl>
+<h4>Select which numerical datapoint you need:</h4>
+<cva-ddl [cvaDDLOptions]="numericDataPointsList" (cvaDDLOptionChange)="updateSelectedNumericalColumn($event)"></cva-ddl>
+
+@if (desiredColumn.length > 0){
+  <p>Here is the {{desiredMathOp}}:</p>
+  <p>{{indicator}}</p>
+}

@@ -1,0 +1,19 @@
+<h2 class="widgetHeader">--Table Component--</h2>
+<p>
+  <cc-datatable
+  hover
+  [data]="tableData"
+  [config]="tableConfig"
+  pagination
+  controls
+  [paginationTotalRecords]="paginationTotalRecords"
+  (ccDatatablePagination)="handleDatatablePagination($event)"
+  paginationItemsPerPageOptions="[20, 50, 100, 200]"
+  pageNumbers
+  ></cc-datatable>
+</p>
+@if (paginationPage > 0){
+<p>
+  Page: {{paginationPage}}
+</p>
+}
